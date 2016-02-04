@@ -36,3 +36,13 @@ Even when all dependencies perform well the aggregate impact of even 0.01% downt
 
 ***
 When everything is healthy the request flow can look like this:
+
+* **plus 1
+* **plus 2
+* **plus 3**
+
+And then
+- minus 1
+- minus 2
+- minus 3
+
