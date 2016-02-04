@@ -12,6 +12,7 @@ The following links provide more context around Hystrix and the challenges that 
 * “Performance and Fault Tolerance for the Netflix API”
 * “Application Resilience in a Service-oriented Architecture”
 * “Application Resilience Engineering & Operations at Netflix”
+* [[What Problem does Hysterix Solve?]]
 
 ##What is Hysterix for?
 Hystrix is designed to do the following:
