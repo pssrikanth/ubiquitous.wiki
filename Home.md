@@ -1,3 +1,5 @@
+
+---
 #What is Hystrix
 In a distributed environment, inevitably some of the many service dependencies will fail. Hystrix is a library that helps you control the interactions between these distributed services by adding latency tolerance and fault tolerance logic. Hystrix does this by isolating points of access between the services, stopping cascading failures across them, and providing fallback options, all of which improve your system’s overall resiliency.
 
@@ -19,3 +21,17 @@ Give protection from and control over latency and failure from dependencies acce
 * Fail fast and rapidly recover.
 * Fallback and gracefully degrade when possible.
 * Enable near real-time monitoring, alerting, and operational control.
+
+##What problem does Hysterix solve?
+Applications in complex distributed architectures have dozens of dependencies, each of which will inevitably fail at some point. If the host application is not isolated from these external failures, it risks being taken down with them.
+
+For example, for an application that depends on 30 services where each service has 99.99% uptime, here is what you can expect:
+    99.9930 = 99.7% uptime
+    0.3% of 1 billion requests = 3,000,000 failures
+    2+ hours downtime/month even if all dependencies have excellent uptime.
+Reality is generally worse.
+
+Even when all dependencies perform well the aggregate impact of even 0.01% downtime on each of dozens of services equates to potentially hours a month of downtime **if you do not engineer the whole system for resilience**.
+
+***
+When everything is healthy the request flow can look like this:
