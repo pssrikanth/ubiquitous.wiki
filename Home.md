@@ -1,4 +1,4 @@
-
+![Ubiquitous Logo](https://github.com/pssrikanth/ubiquitous/blob/images/hystrix-logo-tagline-640.png)
 ---
 #What is Hystrix
 In a distributed environment, inevitably some of the many service dependencies will fail. Hystrix is a library that helps you control the interactions between these distributed services by adding latency tolerance and fault tolerance logic. Hystrix does this by isolating points of access between the services, stopping cascading failures across them, and providing fallback options, all of which improve your system’s overall resiliency.
